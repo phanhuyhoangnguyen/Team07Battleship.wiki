@@ -39,20 +39,20 @@ C#
 •	Do not create formatted blocks of asterisks around comments: /*…*/
 # Language Guidelines
 The following sections focus on how the programmer should code under different scenarios with different data type:
-String Data Type
-•	For concatenating short strings, use the + operator as shown in the following code.
-C#
-            string displayName = nameList[n].LastName + ", " + nameList[n].FirstName;
-•	On the other hand, to append a bigger strings especially when using a loop. Use a StringBuilder object.
-C#
-            var phrase = "lalalalalalalalalalalalalalalalalalalalalalalalalalalalalala";
-            var manyPhrases = new StringBuilder();
-            for (var i = 0; i < 10000; i++)
-            {
-                manyPhrases.Append(phrase);
-            }
-            //Console.WriteLine("tra" + manyPhrases);
-Implicitly Typed Local Variables
+## String Data Type
+* •	For concatenating short strings, use the + operator as shown in the following code.
+* C#
+*             string displayName = nameList[n].LastName + ", " + nameList[n].FirstName;
+* 	On the other hand, to append a bigger strings especially when using a loop. Use a StringBuilder object.
+* C#
+*             var phrase = "lalalalalalalalalalalalalalalalalalalalalalalalalalalalalala";
+*             var manyPhrases = new StringBuilder();
+*             for (var i = 0; i < 10000; i++)
+*             {
+*                 manyPhrases.Append(phrase);
+*             }
+*             //Console.WriteLine("tra" + manyPhrases);
+## Implicitly Typed Local Variables
 •	Use implicit typing for local variables when the type of the variable is obvious from the right side of the assignment, or when the precise type is not important.
 C#
             // When the type of a variable is clear from the context, use var 
