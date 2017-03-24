@@ -1,42 +1,43 @@
 To make sure, the code was organized nicely and can be easily read by any other team member as well as any programmer. We have agreed to code our program followed Microsoft Coding Convention. 
 
 Coding conventions (aka coding standard) can be described as a guideline on how programmer should code their programs. The Coding conventions are served for making sure:
-•	Consistent looking between any file of code, so that readers can easily focus on content, not layout.
-•	Allowing Reader to quickly understand the code by making assumptions based on previous experience.
-•	Able to facilitate copying, changing, and maintaining the code by any other programmer.
+* Consistent looking between any file of code, so that readers can easily focus on content, not layout.
+* Allowing Reader to quickly understand the code by making assumptions based on previous experience.
+* Able to facilitate copying, changing, and maintaining the code by any other programmer.
 
 The Coding Guide can be divided by 4 main section: Naming, Layout, Commenting and Language Conventions:
 
-Naming Conventions
-•	Using English as standard language for naming any name in the class.
-•	Naming should be meaningful and suitable for its program.
-•	For classes, method, namespace: use PascalCasing. E.g. ClockProgram
-•	For fields, variables and parameters names: use camelCasing. E.g. _myClock.
-•	Constant are UPPER_CASE.
-•	Do not use hyphens or any other nonalphanumeric character
-•	Avoid using any reserved word: such as Class, int,… for naming any indentifiers
-Layout Conventions
+# Naming Conventions
+* Using English as standard language for naming any name in the class.
+* Naming should be meaningful and suitable for its program.
+* For classes, method, namespace: use PascalCasing. E.g. ClockProgram
+* For fields, variables and parameters names: use camelCasing. E.g. _myClock.
+* Constant are UPPER_CASE.
+* Do not use hyphens or any other nonalphanumeric character
+* Avoid using any reserved word: such as Class, int,… for naming any indentifiers
+
+# Layout Conventions
 Good layout uses formatting to emphasize the structure of your code and to make the code easier to read.
-•	Write only one statement per line.
-•	Write only one declaration per line.
-•	Use indent to make well, clear structure.
-•	Add at least one blank line between method definitions and property definitions.
-•	Use parentheses to make clauses in an expression apparent, as shown in the following code.
+* Write only one statement per line.
+* Write only one declaration per line.
+* Use indent to make well, clear structure.
+* Add at least one blank line between method definitions and property definitions.
+* Use parentheses to make clauses in an expression apparent, as shown in the following code.
 C#
             if ((val1 > val2) && (val1 > val3))
             {
                 // Take appropriate action.
             }
-Commenting Conventions
-•	Place the comment on a separate line, not at the end of a line of code.
-•	Begin comment text with an uppercase letter.
-•	End comment text with a period.
-•	Insert one space between the comment delimiter (//) and the comment text, as shown in the following example.
+# Commenting Conventions
+* Place the comment on a separate line, not at the end of a line of code.
+* Begin comment text with an uppercase letter.
+* End comment text with a period.
+* Insert one space between the comment delimiter (//) and the comment text, as shown in the following example.
 C#
             // The following declaration creates a query. It does not run
             // the query.
 •	Do not create formatted blocks of asterisks around comments: /*…*/
-Language Guidelines
+# Language Guidelines
 The following sections focus on how the programmer should code under different scenarios with different data type:
 String Data Type
 •	For concatenating short strings, use the + operator as shown in the following code.
