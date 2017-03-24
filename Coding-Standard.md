@@ -23,8 +23,9 @@ Good layout uses formatting to emphasize the structure of your code and to make 
 * Use indent to make well, clear structure.
 * Add at least one blank line between method definitions and property definitions.
 * Use parentheses to make clauses in an expression apparent, as shown in the following code.
+
 C#
-            if ((val1 > val2) && (val1 > val3))
+            //  if ((val1 > val2) && (val1 > val3))
             {
                 // Take appropriate action.
             }
@@ -106,7 +107,6 @@ The following sections focus on how the programmer should code under different s
 C#
             // Preferred syntax. Note that you cannot use var here instead of string[].
             string[] vowels1 = { "a", "e", "i", "o", "u" };
-
 
             // If you use explicit instantiation, you can use var.
             var vowels2 = new string[] { "a", "e", "i", "o", "u" };
@@ -268,6 +268,6 @@ C#
                              from score in student.Scores
                              where score > 90
                              select new { Last = student.LastName, score };
-Refferences:
-https://msdn.microsoft.com/en-us/library/ms229002(v=vs.110).aspx
-https://msdn.microsoft.com/en-us/library/ff926074.aspx
+# Refferences:
+* https://msdn.microsoft.com/en-us/library/ms229002(v=vs.110).aspx
+* https://msdn.microsoft.com/en-us/library/ff926074.aspx
