@@ -40,61 +40,69 @@ C#
 # Language Guidelines
 The following sections focus on how the programmer should code under different scenarios with different data type:
 ## String Data Type
-* •	For concatenating short strings, use the + operator as shown in the following code.
-* C#
-*             string displayName = nameList[n].LastName + ", " + nameList[n].FirstName;
+* 	For concatenating short strings, use the + operator as shown in the following code.
+
+`C#`
+            `string displayName = nameList[n].LastName + ", " + nameList[n].FirstName;`
+
 * 	On the other hand, to append a bigger strings especially when using a loop. Use a StringBuilder object.
-* C#
-*             var phrase = "lalalalalalalalalalalalalalalalalalalalalalalalalalalalalala";
-*             var manyPhrases = new StringBuilder();
-*             for (var i = 0; i < 10000; i++)
-*             {
-*                 manyPhrases.Append(phrase);
-*             }
-*             //Console.WriteLine("tra" + manyPhrases);
+
+`C#`
+            `var phrase = "lalalalalalalalalalalalalalalalalalalalalalalalalalalalalala";`
+            `var manyPhrases = new StringBuilder();`
+            `for (var i = 0; i < 10000; i++)`
+            `{`
+                `manyPhrases.Append(phrase);`
+            `}`
+            `//Console.WriteLine("tra" + manyPhrases);`
+
 ## Implicitly Typed Local Variables
-•	Use implicit typing for local variables when the type of the variable is obvious from the right side of the assignment, or when the precise type is not important.
-C#
-            // When the type of a variable is clear from the context, use var 
-            // in the declaration.
-            var var1 = "This is clearly a string.";
-            var var2 = 27;
-            var var3 = Convert.ToInt32(Console.ReadLine());
-•	Do not use var when the type is not apparent from the right side of the assignment.
-C#
-            // When the type of a variable is not clear from the context, use an
-            // explicit type.
-            int var4 = ExampleClass.ResultSoFar();
-•	Do not rely on the variable name to specify the type of the variable. It might not be correct.
-C#
-            // Naming the following variable inputInt is misleading. 
-            // It is a string.
-            var inputInt = Console.ReadLine();
-            Console.WriteLine(inputInt);
-•	Use implicit typing to determine the type of the loop variable in for and foreach loops.
-The following example uses implicit typing in a for statement.
-C#
-            var syllable = "ha";
-            var laugh = "";
-            for (var i = 0; i < 10; i++)
-            {
-                laugh += syllable;
-                Console.WriteLine(laugh);
-            }
-The following example uses implicit typing in a foreach statement.
-C#
-            foreach (var ch in laugh)
-            {
-                if (ch == 'h')
-                    Console.Write("H");
-                else
-                    Console.Write(ch);
-            }
-            Console.WriteLine();
-Unsigned Data Type
-•	In general, use int rather than unsigned types. The use of int is common throughout C#, and it is easier to interact with other libraries when you use int.
-Arrays
-•	Use the concise syntax when you initialize arrays on the declaration line.
+*	Use implicit typing for local variables when the type of the variable is obvious from the right side of the assignment, or when the precise type is not important.
+
+`C#`
+            `// When the type of a variable is clear from the context, use var `
+            `// in the declaration.`
+            `var var1 = "This is clearly a string.";`
+            `var var2 = 27;`
+            `var var3 = Convert.ToInt32(Console.ReadLine());`
+*  	Do not use var when the type is not apparent from the right side of the assignment.
+
+`C#`
+            `// When the type of a variable is not clear from the context, use an`
+            `// explicit type.`
+            `int var4 = ExampleClass.ResultSoFar();`
+*  	Do not rely on the variable name to specify the type of the variable. It might not be correct.
+
+`C#`
+            `// Naming the following variable inputInt is misleading. `
+            `// It is a string.`
+            `var inputInt = Console.ReadLine();`
+            `Console.WriteLine(inputInt);`
+* 	Use implicit typing to determine the type of the loop variable in for and foreach loops. The following example uses implicit typing in a for statement:
+
+`C#`
+            `var syllable = "ha";`
+            `var laugh = "";`
+            `for (var i = 0; i < 10; i++)`
+            `{`
+                `laugh += syllable;`
+                `Console.WriteLine(laugh);`
+            `}`
+* The following example uses implicit typing in a foreach statement.
+
+`C#`
+            `foreach (var ch in laugh)`
+            `{`
+                `if (ch == 'h')`
+                    `Console.Write("H");`
+                `else`
+                    `Console.Write(ch);`
+            `}`
+            `Console.WriteLine();`
+## Unsigned Data Type
+* 	In general, use int rather than unsigned types. The use of int is common throughout C#, and it is easier to interact with other libraries when you use int.
+## Arrays
+* 	Use the concise syntax when you initialize arrays on the declaration line.
 C#
             // Preferred syntax. Note that you cannot use var here instead of string[].
             string[] vowels1 = { "a", "e", "i", "o", "u" };
@@ -108,7 +116,7 @@ C#
             vowels3[0] = "a";
             vowels3[1] = "e";
             // And so on.
-Delegates
+## Delegates
 •	Use the concise syntax to create instances of a delegate type.
 C#
         // First, in class Program, define the delegate type and a method that  
