@@ -1,5 +1,5 @@
 The documentation of the “Battleship” swingame codes base:
-Generally, tt is simple, easy to understand, and organized very well. Although some of it aren’t yet completely documented.
+Generally, tt is simple, easy to understand, and organised very well. Although some of it aren’t yet completely documented.
 There are lots of documentation aspects that we could investigate:
 
 ## **Classes**
@@ -10,7 +10,7 @@ Example:
 
 ## **Properties**
 In the properties documentation, there is always the explanation about the value and return.
-The value explain about the value of the property, which tells us about what is the property is about.
+The value explains the value of the property, which tells us about what is the property is about.
 The return explain about the return value of the property, what are we expecting to get if we called the property.	Summary:
 ''' <summary> Returns the human player. </summary>
 [GameController.vb, lines 30-32]
@@ -27,10 +27,11 @@ In the structure documentation, there is always summary for it to explain the st
 [HighScoreController.vb, lines 14-17]
 
 ## **Modules**
+**General:**
 In the modules documentation, there is always summary and remark to explain about the modules. There are also parameter explanations as well.
-The summary explain about what the module do, what can we expect the module to function.
-The remark provide extra information about the module where needed. Just similar to commenting it.
-The parameter explanation is showing each of the parameter are, and which it indicates to.
+The summary explains about what the module do, what can we expect the module to function.
+The remark provides extra information about the module where needed. Just similar to commenting it.
+The parameter explanation is showing each of the parameters are, and which it indicates to.
 Summary:
 ''' <summary> Starts a new game.</summary>
 [GameController.vb, lines 60-62]
@@ -42,10 +43,10 @@ Params:
 ''' <param name="args">not used</param>
 [GameController.vb, lines 105-106]
 
-## **Details**
-### General:
-Inside the modules, there are lots of small documentation just explaining about the code statements. The codes can be various, such as looping, conditional, and declaration statements. Each of them are documented by giving a comment about what it is, or what it should do.
-There are also documentation about the handler statements, which is for giving a handle to an object if it get inputs or reactions.
+**Details:**
+Inside the modules, there are lots of small documentation just explaining about the code statements. The codes can be various, such as looping, conditional, and declaration statements. Each of them is documented by giving a comment about what it is, or what it should do.
+There are also documentation about the handler statements, which is for giving a handle to an object if it gets inputs or reactions.
+
 **Conditional statement:**
 'create the players
         Select Case _aiSetting
@@ -57,6 +58,7 @@ There are also documentation about the handler statements, which is for giving a
                 _ai = New AIHardPlayer(_theGame)
         End Select
 [GameController.vb, lines 72]
+
 **Looping statement:**
 'Game Loop
         Do
@@ -64,13 +66,16 @@ There are also documentation about the handler statements, which is for giving a
             DrawScreen()
         Loop Until SwinGame.WindowCloseRequested() = True Or CurrentState = GameState.Quitting
 [GameLogic.vb, lines 11]
+
 **Declaring statement:**
 'Create the game
 [GameController.vb, lines 69]
+
 **Handler Statement:**
 'AddHandler _human.PlayerGrid.Changed, AddressOf GridChanged
 AddHandler _ai.PlayerGrid.Changed, AddressOf GridChanged
 [GameController.vb, lines 84]
+
 **Etc:**
 'deploy the players
 [GameController.vb, lines 188]
@@ -78,7 +83,7 @@ AddHandler _ai.PlayerGrid.Changed, AddressOf GridChanged
 [GameLogic.vb, lines 3]
 
 ## **Resources**
-The resources documentation in the codes are also explained in short and clear explaination.
+The resources documentation in the codes is also explained in short and clear explanation.
 Load resources:
 'Backgrounds
 NewImage("Menu", "main_page.jpg")
@@ -87,7 +92,7 @@ NewImage("Deploy", "deploy.jpg")
 [GameResources.vb, lines 14-17]
 
 
-However, we have found that not all of statements and modules are explained, while each of classes are summarized.
+However, we have found that not all of statements and modules are explained, while each of classes is summarised.
 For the detailed codes documentation in each main files:
 
 **DeploymentController.vb**
@@ -153,4 +158,4 @@ Statements: Documented only on the confusing statements. (Ex: lines 51, 53, 106,
 Total line codes: 270
 
 
-Once the codes are converted, we need to fix some of the codes that are described in the list of functional issues. To fix it, we should understand about the codes first, what it is for and what other codes are related to it, so that we can understand clearly about the codes and change the one needed to be changed. It is very helpful that some of the codes are documented, even if some of those aren’t clearly documented. It can help us to understand the other codes that haven’t yet documented. Along with that, we can provide more documentation to those codes that haven’t yet completely documented. It is not easy to understand other developer codes, but with some of the documentation provided, it can be more easily to understand.
+Once the codes are converted, we need to fix some of the codes that are described in the list of functional issues. To fix it, we should understand about the codes first, what it is for and what other codes are related to it so that we can understand clearly about the codes and change the one needed to be changed. It is very helpful that some of the codes are documented, even if some of those aren’t clearly documented. It can help us to understand the other codes that haven’t yet documented. Along with that, we can provide more documentation to those codes that haven’t yet completely documented. It is not easy to understand other developer codes, but with some of the documentation provided, it can be more easily to understand.
