@@ -14,3 +14,25 @@ Below are the reported issues from our group members when testing the existing V
 7. The winner screen is inconsistent display.
 cannot change orientation
 
+The things that need to be fixed in the codes by several of my testing:
+
+Features Problem Correct
+Ship allocation The ship allocation when we pressed the leftright or updown button to set the ship. The location of the ship are placed automatically in the top left. The ship should be keep on their position while rotating, not moved to the top left of the grid.
+
+Ship rotation The ship rotation are not working at all when we pressed the leftright or updown button to set the ship. When we pressed the leftright or updown to rotate the ship, the ship should simply rotate to that direction.
+
+Coordinates The coordinates of the ship when we want to set the ship is not correct. It is somehow below 3 blocks of the pressed grid. The coordinates of the ship should be on the grid that is clicked.
+
+High Scores Go to menu after clicking any button. Need to keep at high scores page after we set our high scores, for example after click ‘enter’. The things that can be improvised:
+
+Features Improvisation Ideas
+
+Setup menu Show a message or something that indicates which mode are chosen.
+
+Scores window Give a button to back or navigate to another page instead of guessing with pressing esc.
+
+Quit button Give a confirmation to quit.
+
+Ship allocation message The message need to be changed when a correct placement is made, so that it couldn’t make the player confused.
+
+Animation effect Add explosion animation effect after hit a ship or hit a water.
