@@ -14,6 +14,7 @@ Below are the reported issues from our group members when testing the existing V
 7. The winner screen is inconsistent display.
 cannot change orientation
 
+**Gabriel Andreas** has found:
 The things that need to be fixed in the codes by several of my testing:
 
 Features Problem Correct
