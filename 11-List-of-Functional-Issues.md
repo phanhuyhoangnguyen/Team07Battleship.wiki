@@ -30,3 +30,10 @@ Features Improvisation Ideas
 3. Quit button Give a confirmation to quit.
 4. Ship allocation message The message need to be changed when a correct placement is made, so that it couldn’t make the player confused.
 5. Animation effect Add explosion animation effect after hit a ship or hit a water.
+
+**Dai Trung Duong Luong** has found out:
+1. At first, players do not know which level (easy, medium, hard) they are playing
+2. Players would be very confused and feel hard to set location of ships, which one should vertical and horizontal. Furthermore, the warning message is not enough information to to help them understand.
+3. In score record, do not have enough space to write their name, only 3 characters and only display 2 characters when users are typing.
+4. In score record, navigation bar disappears so users would be confused where they are in and how to be back Home.
+5. Background song (sound) could make players serious and tedious.
