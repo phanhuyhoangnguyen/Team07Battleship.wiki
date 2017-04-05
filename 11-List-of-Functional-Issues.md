@@ -1,5 +1,21 @@
 Below are the reported issues from our group members when testing the existing VB.Net project :
 
+**Overall** :
+
+Major issues :
+1. Incorect ship placement coordinate (unsynchronize with mouse position). The ship always below 3 blocks than the targeted locks. The coordinates of the ship should be on the grid that is clicked.
+2. Ship allocation The ship allocation when we pressed the leftright or updown button to set the ship. The location of the ship are placed automatically in the top left. The ship should be keep on their position while rotating, not moved to the top left of the grid.
+3. Ship rotation The ship rotation are not working at all when we pressed the leftright or updown button to set the ship. When we pressed the leftright or updown to rotate the ship, the ship should simply rotate to that direction.
+4. High Scores Go to menu after clicking any button. Need to keep at high scores page after we set our high scores, for example after click ‘enter’.
+
+Minor issues :
+1. Unable to go to the home menu when adjusting the ships location.
+2. Unable to go to the home menu while playing the game.
+3. Play button can suddenly dissappear when  adjusting the ships location (clicking the → or ↑ button).
+4. Function Random Rearrange ship are faulty after a number of clicks.
+5. At first, players do not know which level (easy, medium, hard) they are playing.
+6. In score record, navigation bar disappears so users would be confused where they are in and how to be back Home.
+
 **Cindy Wijaya** has discovered :
 1. Coordinates of ships are not correctly placed where the mouse is at (s
 3. Unable to go to the home menu when adjusting the ships location.
