@@ -7,12 +7,13 @@ Below are the reported issues from our group members when testing the existing V
 5. Play button can suddenly dissappear when  adjusting the ships location (clicking the → or ↑ button).
 
 **Phan Huy Hoang Nguyen** has found:
-1. Function Manual Rearrange ship are not working.
+1. AI code for medium and hard mode is incompleted.
+2. Function Manual Rearrange ship are not working.
 3. Function Random Rearrange ship are faulty after a number of clicks.
 4. The function start are error. The game can’t be played sometime.
 5. Name Input’s Placeholder are not shown properly
-7. The winner screen is inconsistent display.
-cannot change orientation
+5. The winner screen is inconsistent display.
+6. cannot change orientation
 
 **Gabriel Andreas** has found:
 1. Ship allocation The ship allocation when we pressed the leftright or updown button to set the ship. The location of the ship are placed automatically in the top left. The ship should be keep on their position while rotating, not moved to the top left of the grid.
