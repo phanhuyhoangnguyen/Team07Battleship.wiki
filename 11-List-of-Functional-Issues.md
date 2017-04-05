@@ -13,7 +13,7 @@ Below are the reported issues from our group members when testing the existing V
 4. The function start are error. The game can’t be played sometime.
 5. Name Input’s Placeholder are not shown properly
 5. The winner screen is inconsistent display.
-6. cannot change orientation
+6. Cannot change orientation.
 
 **Gabriel Andreas** has found:
 1. Ship allocation The ship allocation when we pressed the leftright or updown button to set the ship. The location of the ship are placed automatically in the top left. The ship should be keep on their position while rotating, not moved to the top left of the grid.
