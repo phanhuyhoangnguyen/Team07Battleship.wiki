@@ -43,3 +43,12 @@ Minor issues :
 3. In score record, do not have enough space to write their name, only 3 characters and only display 2 characters when users are typing.
 4. In score record, navigation bar disappears so users would be confused where they are in and how to be back Home.
 5. Background song (sound) could make players serious and tedious.
+
+**Nguyen The Duy** has found out:
+1. A player can only exit by press Escape button.
+2. A player cannot allocate the ship on the the position they want.
+3. A player cannot go back to previous state.
+4. The music is not suitable for the game.
+5. There is only one music in the game.
+6. A player cannot place the ship horizontally.
+7. A pace of the game happen really fast.
